@@ -1,0 +1,21 @@
+WEB 이란 ?
+ 네트워크(NT)의 하나의 기술 -> HTTP
+ 네트워크 7계층중 7단계 Application Layer를 다룬다.
+ 정적 파일을 다룬다.
+
+HTTP란?
+ Hypertext Transfer Protocol
+
+왜 JAVA로 WEB를 개발 하는가?
+ 초기 개발 당시 네트워크 개발하는데 JAVA로 개발했었기 때문에 네트워크 개발쪽으로 JAVA가 최적화되어 여태까지 많은 곳에서 사용한다.
+ JAVA는 모든 OS에서 사용가능하다. 포터블한 환경을 제공하는 JVM 덕분이다.
+
+WEB을 사용하는 이유 ?
+ OpenAPI
+
+
+Chrome 강력 새로고침
+ F12번 눌러서 개발도구 연다음에 새로고침버튼 우클릭.
+
+HTML
+ 한글이 안깨지게 하기위해서는 <head></head>에 meta:utf 를 입력해주면 된다.
